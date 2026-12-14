@@ -7,23 +7,23 @@ async function main() {
     try {
         await endereco.setCep("72015565");
 
-        console.log("DADOS DO ENDEREÇO");
+        console.log("╰⟢ DADOS DO ENDEREÇO");
         console.log("--------------------------");
 
-        console.log("CEP:", endereco.getCep());
-        console.log("Logradouro:", endereco.getLogradouro());
-        console.log("Bairro:", endereco.getBairro());
-        console.log("Cidade:", endereco.getCidade());
-        console.log("UF:", endereco.getUf());
+        console.log("— ★ CEP:", endereco.getCep());
+        console.log("— ★ Logradouro:", endereco.getLogradouro());
+        console.log("— ★ Bairro:", endereco.getBairro());
+        console.log("— ★ Cidade:", endereco.getCidade());
+        console.log("— ★ UF:", endereco.getUf());
 
-        console.log("Complemento:",
+        console.log("╰⟢ Complemento:",
             endereco.getComplemento() || "Não informado");
 
-        console.log("DDD:", endereco.getDdd());
-        console.log("IBGE:", endereco.getIbge());
+        console.log("— ★ DDD:", endereco.getDdd());
+        console.log("— ★ IBGE:", endereco.getIbge());
 
         console.log("--------------------------");
-        console.log("Endereço completo:");
+        console.log("╰⟢ Endereço completo:");
         console.log(endereco.mostrarEnderecoCompleto());
 
     } catch (erro) {
